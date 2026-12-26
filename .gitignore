@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.npm-cache/
+__pycache__/
+*.py[cod]
+*.sqlite3
+.venv/
+venv/
+env/
+
+# Builds
+dist/
+build/
+.expo/
+web-build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Media / uploads (keep curated public images)
+backend/media/
+backend/staticfiles/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
